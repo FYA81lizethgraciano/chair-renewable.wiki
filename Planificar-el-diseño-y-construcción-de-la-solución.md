@@ -1,0 +1,2 @@
+Planificar el diseño y construcción de la solución:
+
