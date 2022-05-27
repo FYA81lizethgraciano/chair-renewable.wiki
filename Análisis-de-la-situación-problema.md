@@ -1,3 +1,4 @@
-Análisis de la situación problema.
+Análisis de la situación problema:
 
-EL pebleema que vemos con la silla es
+El problema que vemos con la silla es adecuar la silla para que quede mas cómoda.
+
